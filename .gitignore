@@ -1,0 +1,42 @@
+# Python / Virtual Environments
+.venv/
+.build_venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build & Packaging Artifacts
+dist/
+build_tmp/
+*.dmg
+*.app/
+*.icns
+*.spec
+
+# Voice Models, Audio Data & Personal Recordings (excluded for size, copyright, and privacy)
+models/
+audio_raw/
+vocals_raw/
+user_voice/
+verify/
+tmp_decode/
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+
+# Third-Party Binaries & Virtual Mic Driver Source/Build
+drivers/
+virtual_mic_src/
+*.vst3/
+*.driver/
+
+# Local User Settings & OS Files
+ui_settings.json
+.DS_Store
